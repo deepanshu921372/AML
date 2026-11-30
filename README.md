@@ -1,4 +1,4 @@
-# Advances in Machine Learning Lab Practical File Codes - 7th Semester - Kunsh Sabharwal
+# Advances in Machine Learning Lab Practical File Codes - 7th Semester - Deepanshu Sharma
 
 ## Practical 1 - 6/8/26
 
